@@ -1,4 +1,4 @@
-# Hi, I'm Victor (Vic) Nguyen
+# Hi, I'm Victor Nguyen
 
 Computer Science student at UMass Amherst, class of 2029. I build simulations, data tools and AI apps, mostly in Python and TypeScript, and I try to measure whether they work.
 
