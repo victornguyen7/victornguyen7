@@ -33,7 +33,7 @@ A desktop pet that tracks study time and streaks, and merges Canvas and calendar
 ## Open source
 
 - **[PathReview](https://github.com/victornguyen7/pathreview)**: fixed a `/health` endpoint that reported a hard-coded safety event count, using rolling one-hour counts in Redis.
-- **CampusOS**: merged a landing page design spec that closed an open issue.
+- **[CampusOS](https://github.com/NITRR-Official/CampusOS/pull/135)**: merged a landing page design spec that closed an open issue.
 
 ## Right now
 
